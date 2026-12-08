@@ -66,6 +66,11 @@ tar xzvf gift.tar.gz
 
 age will ask for the passphrase. Type the twelve answers joined together.
 
+**What is the prize?** An UwU Underground-themed Hyprland desktop (a "rice"),
+packaged as a Guix Home configuration. You need Guix to apply it, but you can
+unpack the gift and read every file without it. The note inside, `gift.txt`,
+tells you how to try it safely first.
+
 No age installed? Most distros have it (`apt install age`, `pacman -S age`,
 `nix-shell -p age`).
 

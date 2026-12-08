@@ -15,4 +15,9 @@ age -d -o gift.tar.gz final_gift.tar.gz.age
 tar xzvf gift.tar.gz
 ```
 
-Inside is `gift.txt`. Merry Cryptmas! ❄️
+Inside you will find `gift.txt` and a folder called `uwu-rice/`. Read
+`gift.txt` first. The prize is an UwU Underground-themed Hyprland desktop,
+packaged as a Guix Home configuration (`uwu-rice/uwu-rice.scm`). The notes at
+the top of that file explain how to try it safely before applying it.
+
+Merry Cryptmas! ❄️
