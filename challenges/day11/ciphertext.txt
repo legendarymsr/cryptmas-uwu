@@ -1,2 +1,2 @@
-# each block is 3 ASCII letters read as one big-endian integer
+# each block is up to 3 ASCII letters read as one big-endian integer
 9058415 20132297 22215392

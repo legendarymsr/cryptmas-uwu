@@ -11,6 +11,8 @@ about it.
 
 Look at the case of each letter. That is the message.
 
+ps: Yennifur counts in fives.
+
 **Files:** `memo.txt`
 
 *Difficulty: easy*

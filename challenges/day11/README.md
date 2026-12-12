@@ -8,7 +8,7 @@ The crew's "military grade" holiday vault came with a public key. The modulus
 is small enough to factor with a pocket calculator, or one line of Python.
 
 Factor `n`, rebuild the private exponent, and decrypt each block. Each block is
-three ASCII letters read as one big-endian integer.
+up to three ASCII letters read as one big-endian integer.
 
 **Files:** `public_key.txt`, `ciphertext.txt`
 
